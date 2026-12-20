@@ -52,7 +52,7 @@ Stage 14 adds a protected administration area as a native Compose route within t
 - Admin sign-in uses Supabase Auth and an authorization lookup in public.admin_users.
 - Database Row Level Security and server-side functions enforce privileged operations; the service-role key is kept server-side.
 
-See [ADMIN_PROVISIONING.md in the source project](https://github.com/omarelghandour1993/travelluster-app/blob/main/docs/ADMIN_PROVISIONING.md) for the server-side provisioning model. Do not publish admin passwords, service-role keys or signing materials.
+Privileged provisioning is performed by a trusted operator through Supabase server-side administration tools. Admin passwords, service-role keys and signing materials are not published in this portfolio.
 
 ## Screenshots
 
