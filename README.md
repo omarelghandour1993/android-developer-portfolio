@@ -45,7 +45,7 @@ Axvyn is a native Android utility app for document conversion, PDF tools, image 
 
 - **Stack:** Kotlin, Jetpack Compose, Material 3, Android SDK, Gradle, Android NDK/CMake
 - **Highlights:** 10 on-device tools, Android Storage Access Framework, PDFBox-Android, MediaCodec and LAME MP3 encoding
-- [Project overview](./Project-2/README.md) · [Architecture](./Project-2/architecture.md) · [Screenshots](./Project-2/screenshots/) · [APK information](./Project-2/download/README.md)
+- [Project overview](./Axvyn/README.md) · [Architecture](./Axvyn/architecture.md) · [Screenshots](./Axvyn/screenshots/) · [APK information](./Axvyn/download/README.md)
 - [Axvyn source repository](https://github.com/omarelghandour1993/axvyn-convert-tools)
 
 ### Project 3 — Travelluster: Travel Application
@@ -54,7 +54,7 @@ Travelluster is an Android travel application project with flight-related functi
 
 - **Stack:** Native Android and Supabase
 - **Highlights:** Flight-related backend functionality, database migration/deployment work and an in-app admin experience
-- [Project overview](./Project-3/README.md) · [Architecture](./Project-3/architecture.md)
+- [Project overview](./Travelluster/README.md) · [Architecture](./Travelluster/architecture.md)
 - [Travelluster source repository](https://github.com/omarelghandour1993/travelluster-app) (private; access required)
 
 The Travelluster entry is intentionally limited to project details established during development. Additional screens, release versions and implementation specifics should be added when approved project material is available for publication.
