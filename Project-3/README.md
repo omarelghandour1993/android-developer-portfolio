@@ -1,75 +1,39 @@
-# Project-3
+# Travelluster — Android Travel Application
 
-## Project Overview
+## Overview
 
-[PROJECT NAME] is a placeholder project entry for this portfolio.
+Travelluster is a travel-focused Android application project. The development work documented in the project conversations includes flight-related backend functionality, Supabase database migrations and deployment, and an administration experience implemented inside the Android app.
 
-This section should be replaced with a professional summary of the application, the problem it solves, and the value it provides to users.
+The application is being developed as an Android-native product with Supabase as its backend. The project direction explicitly avoids a separate Next.js/web application, GitHub Pages dashboard or standalone web admin panel; administration is an in-app route outside the bottom navigation.
 
-## Problem It Solves
+## Confirmed project scope
 
-[Describe the user problem, target audience, and the need this application addresses.]
+- Native Android application with package/application ID `com.travelluster.app`.
+- Supabase backend integration.
+- Versioned Supabase database migrations and deployment workflow.
+- Flight-related backend function development and deployment.
+- In-app administration route, separate from the bottom navigation.
+- Android production signing and release preparation.
 
-## Main Features
+This public summary is intentionally limited to details established during project development. Further feature descriptions, API provider names, service architecture, version numbers, screenshots and release artifacts should be added only after they are confirmed from the private source repository.
 
-- [FEATURE 1]
-- [FEATURE 2]
-- [FEATURE 3]
-- [FEATURE 4]
+## Source repository
 
-## Application Screenshots
+[Travelluster Android application source](https://github.com/omarelghandour1993/travelluster-app)
 
-Add screenshots in the `./screenshots/` directory.
+**Repository access:** The source repository is private. Visitors to this public portfolio may need to be granted GitHub access to inspect the implementation.
 
-Recommended placeholder files:
+## Screenshots and releases
 
-- [App icon](./screenshots/app-icon.png)
-- [Splash screen](./screenshots/splash-screen.png)
-- [Home screen](./screenshots/home-screen.png)
-- [Feature screen](./screenshots/feature-screen.png)
+No screenshots or downloadable APK/AAB are mirrored into this public project entry yet. Add only approved, public-safe screenshots and release artifacts after verifying the exact build and removing private user data.
 
-## Demonstration Video
+Signing keystores, backup keystores, passwords, service-role keys, environment files and backend secrets must never be published.
 
-Add a demo video to `./demo-video/` and replace this placeholder with the final link.
+## Technologies
 
-- [Demo video placeholder](./demo-video/)
+- Native Android
+- Supabase
+- PostgreSQL and Supabase migrations
+- Supabase Edge Functions / backend functions
 
-## Technologies Used
-
-- [TECHNOLOGY 1]
-- [TECHNOLOGY 2]
-- [TECHNOLOGY 3]
-- [TECHNOLOGY 4]
-
-## Application Architecture
-
-This project should include a short architecture overview, system flow, and component structure. Use this section to document the frontend, backend, and integration approach once the implementation is confirmed.
-
-- Frontend: [FRONTEND STACK]
-- Backend: [BACKEND STACK]
-- Database: [DATABASE]
-- Authentication: [AUTH METHOD]
-- Deployment: [DEPLOYMENT APPROACH]
-
-## My Contribution and Development Process
-
-- Project planning
-- UI and UX design
-- Frontend development
-- API and data integration
-- Testing and debugging
-- Build preparation
-- Deployment preparation
-
-## APK Download
-
-Place the APK in `./download/` when available.
-
-Current status:
-
-- No public APK uploaded yet.
-
-## Current Development Status
-
-[CURRENT DEVELOPMENT STATUS]
-
+More detailed Android SDK, language, dependency and deployment information is intentionally omitted until it can be checked against the private source repository.

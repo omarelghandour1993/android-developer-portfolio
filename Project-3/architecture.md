@@ -1,30 +1,34 @@
-# Project-3 Architecture
+# Travelluster Architecture
 
-## Application Architecture Overview
+## Architecture overview
 
-[Describe the overall system design and the purpose of the application.]
+Travelluster is developed as an Android-native travel application with Supabase as its backend. The project decisions shared during development specify an Android application and Supabase backend rather than a separate web frontend or external web administration dashboard.
 
-## Frontend Architecture
+## Android application
 
-[Describe frontend structure, screens, design patterns, and UI approach.]
+- Package/application ID: `com.travelluster.app`
+- Main product interface and administration experience are delivered within the Android application.
+- The administration route is an in-app route outside the bottom navigation.
 
-## Backend and Database Architecture
+The private source repository should be consulted for the exact Android language, UI toolkit, application modules, dependency versions and navigation implementation before adding lower-level architecture claims.
 
-[Describe the backend logic, services, and database model.]
+## Supabase backend
 
-## Authentication Architecture
+The project work includes:
+- Supabase project configuration and API connectivity.
+- Database schema changes maintained as versioned migrations.
+- Deployment and verification of Supabase migrations.
+- Flight-related backend function implementation/deployment.
+- Authentication and application/backend integration.
 
-[Describe authentication and authorization strategy.]
+Exact table names, policies, function contracts, external flight providers and production settings are not reproduced here because the source repository is private and those details have not been independently inspected for this portfolio update.
 
-## API Communication
+## Release and signing
 
-[Document how the app communicates with APIs and services.]
+The project has a dedicated Android production signing identity associated with the application package ID. Keystore files, backup copies and passwords must remain in private storage and must never be included in this public portfolio.
 
-## Security Considerations
+Record exact versionName, versionCode, APK/AAB download links and verified certificate metadata here only after checking the corresponding release artifacts.
 
-[Describe key security requirements and privacy handling.]
+## Privacy and publication boundary
 
-## Build and Deployment Workflow
-
-[Document the build and release process.]
-
+The public portfolio contains a high-level description only. Do not publish Supabase secrets, service-role keys, database credentials, signing materials, private API credentials, user data or internal deployment configuration.
