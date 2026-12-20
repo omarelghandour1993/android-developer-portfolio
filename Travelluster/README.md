@@ -190,15 +190,12 @@ These are repository-documented test counts, not a claim that every external pro
 
 ## Production Android release
 
-The source repository publishes the signed **Travelluster v1.0.0** production release.
+The source repository publishes the signed **Travelluster v1.0.0 Android APK**.
 
 - [Download APK](https://github.com/omarelghandour1993/travelluster-app/releases/download/v1.0.0/Travelluster-v1.0.0-release.apk)
-- [Download AAB](https://github.com/omarelghandour1993/travelluster-app/releases/download/v1.0.0/Travelluster-v1.0.0-release.aab)
-- [Release page](https://github.com/omarelghandour1993/travelluster-app/releases/tag/v1.0.0)
-- [SHA-256 checksums](https://github.com/omarelghandour1993/travelluster-app/releases/download/v1.0.0/SHA256SUMS.txt)
-- [Build and version information](https://github.com/omarelghandour1993/travelluster-app/releases/download/v1.0.0/VERSION_AND_BUILD_INFO.md)
+- **APK SHA-256:** `a187f7596bc7c182718f472707daaab7543d68b1484816046348564d2fcb97fb`
 
-See [download/README.md](./download/README.md) for package details, artifact sizes and checksums.
+See [download/README.md](./download/README.md) for package details and the checksum.
 
 ## Current release limitations
 
@@ -215,4 +212,3 @@ Travelluster is a travel-research and planning application. The v1.0.0 release d
 - [Hotel provider integration notes](https://github.com/omarelghandour1993/travelluster-app/blob/main/docs/HOTEL_PROVIDERS.md)
 - [Global immigration engine](https://github.com/omarelghandour1993/travelluster-app/blob/main/docs/GLOBAL_IMMIGRATION.md)
 - [Supabase backend](https://github.com/omarelghandour1993/travelluster-app/blob/main/docs/SUPABASE_BACKEND.md)
-- [Production release notes](https://github.com/omarelghandour1993/travelluster-app/releases/tag/v1.0.0)

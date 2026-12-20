@@ -98,14 +98,13 @@ The app combines a local country reference catalog and on-device guest preferenc
 
 **Technology:** Kotlin, Jetpack Compose, Android SDK, Room, DataStore, Hilt, Retrofit, OkHttp, Ktor, Supabase Kotlin SDK, PostgreSQL, Edge Functions, GitHub Actions and pgTAP.
 
-**Production release:** signed Android v1.0.0 APK and AAB are published with SHA-256 checksums. The release notes also identify provider-dependent functionality that still requires complete hosted deployment; flight/hotel booking, payment processing and ticket issuance are not represented as completed in-app transactions.
+**Production release:** the signed Android v1.0.0 APK is published with its SHA-256 checksum. The release notes also identify provider-dependent functionality that still requires complete hosted deployment; flight/hotel booking, payment processing and ticket issuance are not represented as completed in-app transactions.
 
 **Project resources**
 - [Full project overview and ten screenshots](./Travelluster/README.md)
 - [Architecture](./Travelluster/architecture.md)
 - [Screenshot gallery](./Travelluster/screenshots/)
-- [APK, AAB and checksum information](./Travelluster/download/README.md)
-- [Production v1.0.0 release](https://github.com/omarelghandour1993/travelluster-app/releases/tag/v1.0.0)
+- [Android APK download and checksum information](./Travelluster/download/README.md)
 - [Public source repository](https://github.com/omarelghandour1993/travelluster-app)
 
 ## Technologies and areas of work

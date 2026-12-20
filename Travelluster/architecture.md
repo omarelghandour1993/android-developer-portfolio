@@ -92,7 +92,7 @@ The source project documents 440 JVM tests, 8 instrumented Android tests and 465
 
 ## Current release boundary
 
-The signed v1.0.0 release is published as an APK and AAB. Its release notes describe flight/hotel availability and admin role assignment as dependent on hosted Edge Functions and server-side credentials, with deployment partial at release time. The release does not process payment, complete hotel bookings or issue tickets.
+The signed v1.0.0 Android APK is published. Its release notes describe flight/hotel availability and admin role assignment as dependent on hosted Edge Functions and server-side credentials, with deployment partial at release time. The release does not process payment, complete hotel bookings or issue tickets.
 
 ## Related documentation
 
