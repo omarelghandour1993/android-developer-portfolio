@@ -25,15 +25,16 @@ Swapply is an Android-focused product exchange application for Egypt. Users list
 - Swap offers, private conversations, favourites, dashboard and moderation workflows
 - Retro 1980s/1990s arcade-inspired interface with light and dark themes
 - Updated Home-page brand lockup: a prominent 34 px Silkscreen “SWAPPLY” wordmark above a restrained 13 px “Swap what you have” tagline
+- Production Android release v1.0.1 (version code 2), prepared December 20, 2026; see [APK release details](./Swapply/download/README.md).
 
 **Explore Swapply**
 - [Project overview and feature details](./Swapply/README.md)
 - [Technical architecture](./Swapply/architecture.md)
 - [Feature inventory](./Swapply/features.md)
 - [Development process](./Swapply/development-process.md)
-- [Screenshots](./Swapply/screenshots/)
+- [10 dark-mode Android screenshots](./Swapply/screenshots/)
 - [Demo video](./Swapply/demo-video/)
-- [APK downloads](./Swapply/download/)
+- [Production APK release details](./Swapply/download/README.md)
 
 > The source repository is private. This public portfolio contains selected documentation and presentation material, not the application's private source code or credentials.
 

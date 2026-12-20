@@ -29,28 +29,31 @@ The private project documentation and source structure identify the following im
 
 Feature presence in source code is not the same as independent production certification. Live service availability depends on the relevant Supabase, Cloudflare and Firebase configuration and deployment.
 
-## Screenshots
+## Screenshots — dark mode
 
-Add genuine captures from the running Swapply application to `screenshots/`. Suggested filenames:
+Ten genuine screenshots captured from the running Swapply Android app on a connected physical device on December 20, 2026. All images show the dark theme. The profile capture was inspected and does not reveal the account email.
 
-| Screen | Suggested file |
+| Home | Discover |
 |---|---|
-| App icon | `app-icon.png` |
-| Splash screen | `splash-screen.png` |
-| Sign in | `login-screen.png` |
-| Registration | `registration-screen.png` |
-| Marketplace home | `home-screen.png` |
-| Search and filters | `search-screen.png` |
-| Product details | `product-details.png` |
-| Create/edit listing | `add-product.png` |
-| Swap offer | `swap-offer.png` |
-| Offer inbox | `offers-screen.png` |
-| Conversation | `chat-screen.png` |
-| Dashboard | `dashboard.png` |
-| Profile / settings | `profile-screen.png` |
-| Admin tools | `admin-dashboard.png` |
+| ![Swapply home screen in dark mode](./screenshots/01-home.png) | ![Swapply discover screen in dark mode](./screenshots/02-discover.png) |
 
-Only add image links after the corresponding real screenshot files have been committed. Do not present mockups as actual application captures.
+| Categories | Listing details |
+|---|---|
+| ![Swapply categories in dark mode](./screenshots/03-categories.png) | ![Swapply listing details in dark mode](./screenshots/04-listing-details.png) |
+
+| Search results | Offer composer |
+|---|---|
+| ![Swapply search results in dark mode](./screenshots/05-search-results.png) | ![Swapply offer composer in dark mode](./screenshots/06-offer-composer.png) |
+
+| Favourites | Dashboard |
+|---|---|
+| ![Swapply favourites in dark mode](./screenshots/07-favourites.png) | ![Swapply dashboard in dark mode](./screenshots/08-dashboard.png) |
+
+| Profile (email concealed) | My listings |
+|---|---|
+| ![Swapply profile without visible account email](./screenshots/09-profile-private.png) | ![Swapply my listings in dark mode](./screenshots/10-my-listings.png) |
+
+See the [screenshot gallery index](./screenshots/README.md) for the complete file list.
 
 ## Demonstration video
 
@@ -111,17 +114,23 @@ npx cap open android
 
 The native Android project can then be built and tested through Android Studio or Gradle. A working build requires locally supplied configuration such as the appropriate Firebase client configuration and signing setup.
 
-## Download
+## Production Android release
 
-No public release APK is included in this portfolio at this time.
+| Release detail | Value |
+|---|---|
+| Application ID | `com.swapply.app` |
+| Version name | `1.0.1` |
+| Version code | `2` |
+| Release date | December 20, 2026 |
+| Artifact | Signed production APK |
 
-When a distributable release is ready, place the APK in `download/` and update this section with:
-- Exact filename and version
-- Release date
-- SHA-256 checksum
-- Compatibility notes
+**APK:** [Swapply-Production-v1.0.1-2.apk](https://github.com/omarelghandour1993/Swapply/blob/main/release-artifacts/Swapply-Production-v1.0.1-2.apk)
 
-Never commit signing keystores, passwords, private environment files, service-account credentials or backend secrets.
+The APK is hosted in the private Swapply source repository. Downloading it requires access to that repository; it is not yet mirrored as a public binary in this portfolio. See the [source production release commit](https://github.com/omarelghandour1993/Swapply/commit/56df210e287f88f22912b7b11d50f996a8b00e72).
+
+The signed Android App Bundle (AAB) is retained with the local release artifacts and is not published in this public portfolio.
+
+Never publish signing keystores, backup keystores, passwords, private environment files, service-account credentials or backend secrets.
 
 ## Project links
 
